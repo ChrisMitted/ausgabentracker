@@ -1,0 +1,24 @@
+<div class="container">
+
+  <form (ngSubmit)="onSubmit()">
+
+    <label for="amount">Amount:</label>
+    <input [(ngModel)]="amount" step="0.01" min="0.01" type="number" id="amount" name="amount">
+
+    <label for="category">Category:</label>
+    <select [(ngModel)]="category " id="category" name="category">
+
+      @for (category of categoryList; track category.value)
+      {
+      <option [value]="category.value">{{category.label}}</option>
+      }
+
+    </select>
+
+    <label for="date">Date:</label>
+    <input [(ngModel)]="date" type="date" id="date" name="date">
+
+    <button type="submit">Hinzufügen</button>
+
+  </form>
+</div>

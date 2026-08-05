@@ -1,0 +1,59 @@
+.container form {
+    font-family: Arial, Helvetica, sans-serif;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 12px;
+    align-items: center;
+
+    /* Modernes Card-Styling */
+    background-color: #f8f9fa;
+    /* Dezent hellgrau statt knallblau */
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 20px;
+    max-width: 380px;
+}
+
+.container input,
+.container select {
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    outline: none;
+    background-color: #ffffff;
+}
+
+.container input:focus-visible,
+.container select:focus-visible {
+    border-color: #009879;
+    box-shadow: 0 0 0 3px rgba(0, 152, 121, 0.2);
+}
+
+.container label {
+    font-weight: 600;
+    color: #333333;
+}
+
+.container button {
+    grid-column: span 2;
+    background-color: #009879;
+    /* Passend zum Tabellen-Grün */
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    padding: 10px;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+/* Hover-Effekt (Maus drüber) */
+.container button:hover {
+    background-color: #007f65;
+}
+
+/* Active-Effekt (Klick/Draufdrücken) */
+.container button:active {
+    transform: scale(0.98);
+}

@@ -1,0 +1,31 @@
+<table class="expenseList">
+    <thead>
+        <tr>
+            <th></th>
+            <th>Amount</th>
+            <th>Category</th>
+            <th>Date</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @for (expense of expenseItems; track expense.id; let i = $index)
+        {
+        <tr>
+            <td></td>
+            <td class="amount">{{expense.amount | number:'1.2-2' }} €</td>
+            <td>
+                <span [attr.data-category]="expense.category">
+                    {{ getCategoryLabel(expense.category) }}
+                </span>
+            </td>
+            <td>{{expense.date}}</td>
+            <td><button class="deleteButton" (click)="deleteExpense(i)">
+                    &#10005;</button></td>
+        </tr>
+        }
+        <tr class="lastColumn">
+
+        </tr>
+    </tbody>
+</table>

@@ -1,1 +1,37 @@
-/* You can add global styles to this file, and also import other style files */
+.dashboardLayout{
+    display: grid;
+    grid-template-columns: 400px max-content 400px 400px 400px;
+    gap: 30px;
+    align-items: flex-start;
+    height: auto;
+}
+
+.dashboardLayout > * {
+    background-color: rgba(170, 170, 170, 0.233);
+    border-radius: 2px;
+    box-shadow: 2px;
+    padding: 20px;
+    height: 300px;
+}
+
+.kpiContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.kpiContainer > div {
+    background-color: rgba(170, 170, 170, 0.233);
+    border-radius: 2px;
+    padding: 20px;
+    height: 140px; /* Halb so hoch, damit beide zusammen auf ~300px kommen */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.kpiContainer h2 {
+    margin: 10px 0 0 0;
+}
