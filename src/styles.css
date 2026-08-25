@@ -37,3 +37,17 @@
 .kpiContainer h2 {
     margin: 10px 0 0 0;
 }
+
+@media (max-width: 768px) {
+  /* 1. Stapelt deine Dashboard-Karten am Handy sauber untereinander */
+  .dashboardLayout {
+    display: flex !important;
+    flex-direction: column !important;
+  }
+
+  /* 2. Macht den Löschen-Button ohne Maus-Hover auf Touchscreens sichtbar */
+  .expenseList td > button {
+    opacity: 1 !important;
+    visibility: visible !important;
+  }
+}
