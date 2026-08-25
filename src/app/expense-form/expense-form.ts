@@ -12,14 +12,14 @@ import { categoryList } from '../categories';
 export class ExpenseForm {
   @Output() expenseAdded = new EventEmitter<Expense>();
 
-  amount: number = 0;
+  amount?: number;
   category: string = '';
   date: string = '';
 
   categoryList = categoryList;
 
   onSubmit(): void {
-    if (this.amount <= 0 || this.category.trim() === '' || this.date.trim() === '') {
+    if (!this.amount ||this.amount <= 0 || this.category.trim() === '' || this.date.trim() === '') {
       return;
     }
     else {
@@ -30,7 +30,7 @@ export class ExpenseForm {
         date: this.date,
       };
       this.expenseAdded.emit(newExpense);
-      this.amount = 0;
+      this.amount = undefined;
       this.category = '';
       this.date = '';
     }
