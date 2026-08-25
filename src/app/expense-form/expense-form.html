@@ -3,7 +3,7 @@
   <form (ngSubmit)="onSubmit()">
 
     <label for="amount">Amount:</label>
-    <input [(ngModel)]="amount" type="number" id="amount" name="amount" placeholder="0.00">
+    <input [(ngModel)]="amount" step="0.01" type="number" id="amount" name="amount" placeholder="0.00">
 
     <label for="category">Category:</label>
     <select [(ngModel)]="category " id="category" name="category">
