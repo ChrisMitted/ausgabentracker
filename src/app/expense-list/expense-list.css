@@ -1,3 +1,9 @@
+.table-container {
+  max-height: 100%;
+  overflow-y: auto;
+  overflow-x: hidden; 
+}
+
 .expenseList {
     border-collapse: collapse;
     font-family: Arial, Helvetica, sans-serif;
@@ -50,6 +56,13 @@
 .expenseList th,
 .expenseList td {
     padding: 10px 14px;
+}
+
+.expenseList th {
+    position: sticky;
+    top: 0;
+    background-color: #009879;
+    z-index: 1;
 }
 
 .expenseList .amount, .amountSum {

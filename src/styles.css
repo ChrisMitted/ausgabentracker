@@ -12,6 +12,8 @@
     box-shadow: 2px;
     padding: 20px;
     height: 300px;
+    overflow-y: auto;
+    overflow: hidden ;
 }
 
 .kpiContainer {
