@@ -17,20 +17,18 @@ export class ExpenseAmountChart implements OnChanges {
   totals: Record<string, number> = {};
 
   getTotalsPerCategory(): Record<string, number> {
-  
+
     this.expenses.forEach(expense => {
-      if(this.totals[expense.category])
-      {
+      if (this.totals[expense.category]) {
         this.totals[expense.category] += expense.amount;
-      }else
-      {
+      } else {
         this.totals[expense.category] = expense.amount;
       }
     });
     return this.totals;
   }
 
-public pieChartType: ChartType = 'pie';
+  public pieChartType: ChartType = 'pie';
   public pieChartData: ChartConfiguration<'pie'>['data'] =
     {
       labels: [''],
@@ -40,8 +38,10 @@ public pieChartType: ChartType = 'pie';
         }
       ]
     };
-    
-updateChart(): void {
+
+  updateChart(): void {
+    this.totals = {};
+    this.getTotalsPerCategory();
     const newLabels = Object.keys(this.totals);
     const newData = Object.values(this.totals);
 
@@ -55,13 +55,9 @@ updateChart(): void {
     }
   }
 
-   ngOnChanges(changes: SimpleChanges): void {
-    if (changes['expenses']) {
-      const change = changes['expenses']
-
-      if (change.previousValue?.length !== change.currentValue?.length) {
-        this.updateChart();
-      }
-    }
+  ngOnChanges(changes: SimpleChanges): void {
+  if (changes['expenses']) {
+    this.updateChart();
   }
+}
 }

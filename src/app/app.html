@@ -1,8 +1,16 @@
 <div class="dashboardLayout">
     <app-expense-form (expenseAdded)="onExpenseAdded($event)"></app-expense-form>
     <app-expense-list [expenseItems]="expenses"></app-expense-list>
-    <app-expense-chart [categoryItems]="getCategories()"></app-expense-chart>
-    <app-expense-amount-chart></app-expense-amount-chart>
+
+    <div class="chartCard">
+        <h3>Kategorien</h3>
+        <app-expense-chart [categoryItems]="getCategories()"></app-expense-chart>
+    </div>
+
+    <div class="chartCard">
+        <h3>Ausgaben (in €)</h3>
+        <app-expense-amount-chart [expenses]="expenses"></app-expense-amount-chart>
+    </div>
 
     <div class="kpiContainer">
         <div class="sum">

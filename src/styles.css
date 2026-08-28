@@ -1,4 +1,4 @@
-.dashboardLayout{
+.dashboardLayout {
     display: grid;
     grid-template-columns: 400px max-content 400px 400px 400px;
     gap: 30px;
@@ -6,14 +6,23 @@
     height: auto;
 }
 
-.dashboardLayout > * {
+.dashboardLayout>* {
     background-color: rgba(170, 170, 170, 0.233);
     border-radius: 2px;
     box-shadow: 2px;
     padding: 20px;
-    height: 300px;
+    height: 320px;
     overflow-y: auto;
-    overflow: hidden ;
+    overflow: hidden;
+}
+
+.dashboardLayout h3 {
+    margin: 0 0 0px 0;
+    padding: 0;
+    font-size: 1rem;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 .kpiContainer {
@@ -22,11 +31,12 @@
     gap: 20px;
 }
 
-.kpiContainer > div {
+.kpiContainer>div {
     background-color: rgba(170, 170, 170, 0.233);
     border-radius: 2px;
     padding: 20px;
-    height: 140px; /* Halb so hoch, damit beide zusammen auf ~300px kommen */
+    height: 140px;
+    /* Halb so hoch, damit beide zusammen auf ~300px kommen */
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -39,15 +49,13 @@
 }
 
 @media (max-width: 768px) {
-  /* 1. Stapelt deine Dashboard-Karten am Handy sauber untereinander */
-  .dashboardLayout {
-    display: flex !important;
-    flex-direction: column !important;
-  }
+    .dashboardLayout {
+        display: flex !important;
+        flex-direction: column !important;
+    }
 
-  /* 2. Macht den Löschen-Button ohne Maus-Hover auf Touchscreens sichtbar */
-  .expenseList td > button {
-    opacity: 1 !important;
-    visibility: visible !important;
-  }
+    .expenseList td>button {
+        opacity: 1 !important;
+        visibility: visible !important;
+    }
 }
