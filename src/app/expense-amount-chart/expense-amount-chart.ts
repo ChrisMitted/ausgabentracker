@@ -6,7 +6,7 @@ import { BaseChartDirective } from 'ng2-charts';
 
 @Component({
   selector: 'app-expense-amount-chart',
-  imports: [],
+  imports: [BaseChartDirective],
   templateUrl: './expense-amount-chart.html',
   styleUrl: './expense-amount-chart.css',
 })
