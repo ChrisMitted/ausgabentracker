@@ -5,12 +5,13 @@ import { ExpenseList } from "./expense-list/expense-list";
 import { ExpenseChart } from "./expense-chart/expense-chart";
 import { DecimalPipe } from '@angular/common';
 import { getAmountMax, getAmountSum } from './expense-utils';
+import { ExpenseAmountChart } from "./expense-amount-chart/expense-amount-chart";
 
 
 
 @Component({
   selector: 'app-root',
-  imports: [ExpenseForm, ExpenseList, ExpenseChart, DecimalPipe],
+  imports: [ExpenseForm, ExpenseList, ExpenseChart, DecimalPipe, ExpenseAmountChart],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })

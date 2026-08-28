@@ -2,6 +2,7 @@
     <app-expense-form (expenseAdded)="onExpenseAdded($event)"></app-expense-form>
     <app-expense-list [expenseItems]="expenses"></app-expense-list>
     <app-expense-chart [categoryItems]="getCategories()"></app-expense-chart>
+    <app-expense-amount-chart></app-expense-amount-chart>
 
     <div class="kpiContainer">
         <div class="sum">
